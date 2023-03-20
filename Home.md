@@ -1,1 +1,8 @@
-Welcome to the xaiwg wiki!
+# Meetings
+
+## First Meeting
+
+Date:
+Topics:
+Speakers:
+Actions:
